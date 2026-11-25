@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="wrap section"><h1>Página não encontrada.</h1><p>Volte para explorar a Mellow.</p><a className="btn primary" href="/">Voltar ao início</a></main>}

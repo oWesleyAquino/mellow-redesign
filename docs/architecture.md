@@ -1,0 +1,4 @@
+# Arquitetura
+A navegação separa usuário, clube e profissional. Home → serviços → simulador → cadastro demonstrativo; Home → parceiros → perfil profissional → formulário; Home → clube → Founder → consulta oficial. Ajuda e contato são acessíveis via navegação secundária. Login e cadastro não possuem autenticação. Não persistimos os dados de formulários. Rotas de privacidade e termos são próprias do protótipo, com links oficiais.
+
+A lógica de visualização compartilhada entre Next e Node evita duas implementações divergentes. O servidor de prévia usa somente módulos nativos Node. Next usa export estático e parâmetros de rota pré-gerados. A experiência não depende de Supabase. O próximo incremento poderá migrar os blocos compartilhados para componentes React idiomáticos e incorporar ativos oficiais licenciados.

@@ -1,0 +1,2 @@
+# Ativos oficiais
+O ícone oficial é referenciado em https://mellowapp.com.br/images/mellow-icon-512.png. O arquivo original do logotipo completo não foi obtido no ambiente de criação. A marca textual é um marcador tipográfico provisório, não um redesenho. Quando o SVG oficial estiver disponível, salve-o nesta pasta e substitua a função `logo()` em `src/lib/view.mjs`, copiando-a também para `public/assets/view.mjs`. Não altere o desenho original. Imagens externas devem ter autorização de uso antes de publicar o case.
