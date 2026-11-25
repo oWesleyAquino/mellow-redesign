@@ -1,4 +1,4 @@
-# Design system Mellow V1.0
+# Design system Mellow V1.1
 
 Identidade validada: Urban Tech + Minimal Tech + Lifestyle; preservar logotipo original; sem audiovisual; manter motion de interface.
 
@@ -15,3 +15,6 @@ Hover 200–350ms; reveal 550ms; menus 200ms; transição entre documentos via V
 
 ## Componentes
 Header, dropdown, menu móvel, breadcrumb, footer, botão, card de serviço, card de parceiro, hero, seção editorial, CTA, tabs, carrossel manual, FAQ, campos e selects, checkbox, busca, filtros, dialog, estados de resultado e vazio, mockup, mapa, seletor e benefício. Estados interativos incluem hover/focus/active, seleção, expansão, sucesso e validação nativa. Nem todos os 39 componentes planejados foram implementados como componentes React individuais.
+
+## Refinamentos V1.1
+Cards com três regiões (cabeçalho, arte, conteúdo); FAQ single-open com 350 ms e distinção mouse/toque; Experience Lab com transições de aproximadamente 590 ms, camada anterior inerte e cor temática.

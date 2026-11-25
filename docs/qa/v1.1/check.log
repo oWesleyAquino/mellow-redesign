@@ -1,0 +1,5 @@
+
+> mellow-redesign@1.1.0 check
+> node scripts/check.mjs
+
+OK: 19 routes, internal links, H1, assets, no video.

@@ -1,4 +1,4 @@
-# Mellow — Redesign conceitual V1.0
+# Mellow — Redesign conceitual V1.1
 
 Estudo independente de UX/UI, não contratado, aprovado ou operado pela Mellow. A proposta conecta mobilidade, delivery, comércio, eventos, comunidades, clube e parceiros em uma experiência institucional responsiva. Não há backend, cadastro real, pagamentos, audiovisual ou coleta de informações pessoais.
 
@@ -27,7 +27,7 @@ npm test
 npm run build
 ```
 
-A configuração de exportação estática do Next gera `out/`. Use Vercel com preset Next.js ou um servidor estático para `out/`. Não use `npm start` com export estático (o script foi omitido). Não há deploy realizado. A instalação de dependências e o build Next ainda precisam ser realizados em uma rede funcional.
+A configuração de exportação estática do Next gera `out/`. Use Vercel com preset Next.js ou um servidor estático para `out/`. Não use `npm start` com export estático (o script foi omitido). A V1.0 está publicada em https://mellow-redesign.vercel.app/. A V1.1 é uma candidata local, ainda não publicada. Preserve o package-lock.json existente da sua instalação e execute npm install, npm audit, npm run check, npm test e npm run build.
 
 ## Escopo
 
@@ -49,6 +49,16 @@ Para alterar dados e composição, edite `src/lib/*.mjs` e sincronize a cópia d
 
 O ícone, a imagem urbana e as ilustrações são referenciados pelos endereços públicos da Mellow. Não foi possível baixar/verificar o logotipo completo. A marca textual é provisória, não uma proposta de novo logo. As ilustrações SVG locais são substituições conceituais, não fotografias. O uso público da marca e dos ativos exige avaliação de direitos. As páginas legais explicam a demonstração e apontam para as políticas oficiais; não substituem documentos legais da empresa. Não há contador de vagas inventado.
 
+## V1.1 — refinamentos
+
+- Cards de serviço: regiões de texto e arte separadas, sem sobreposição.
+- Experience Lab: animação de saída e entrada da tela completa, cor contextual, stagger e proteção contra cliques sucessivos; movimento reduzido respeitado.
+- FAQ: hover exclusivo com mouse, toque exclusivo em touch, teclado e Escape, transição animada e ARIA sincronizada.
+- Formulários: botões de envio inicialmente desabilitados até o handler de simulação estar registrado.
+- Next.js fixado em 15.5.29 e override PostCSS 8.5.23, reproduzindo a configuração validada pelo usuário na V1.0. Não inclui lockfile novo; preserve o local.
+
 ## QA
 
-`npm run check`: estrutura, 19 rotas, links internos, H1, consistência dos módulos e ausência de vídeo. `npm test`: quatro testes automatizados. O Chromium renderizou a composição HTML/CSS/JS em 1440, 768, 390 e 320 px (76 combinações), sem overflow horizontal; foram testados menus, filtros, busca, diálogo, FAQ, simulador e formulário. As restrições do navegador impediram navegar por HTTP local; o teste carregou diretamente o mesmo HTML/CSS/JS em Chromium, substituindo imagens externas por SVG local e usando fontes de fallback. Não equivale a um teste HTTP end-to-end do Next. Métricas Lighthouse/Core Web Vitals e WCAG AA completo ainda não validados. Veja `docs/qa.md` e capturas em `docs/screenshots/`.
+Veja `docs/qa/v1.1/REPORT.md` para evidências, escopo e bloqueios. `npm run check` e `npm test` passaram. Os testes de Chromium renderizaram o mesmo HTML/CSS/JS em 19 rotas × 10 larguras, com fontes de fallback e imagens locais. O HTTP foi testado separadamente no servidor preview. Não equivale a um E2E do Next publicado. O npm registry não estava acessível neste ambiente; instalação, build Next, auditoria npm e Lighthouse da V1.1 permanecem pendentes. Firefox, WebKit e WCAG integral não foram validados.
+
+Repositório: https://github.com/oWesleyAquino/mellow-redesign

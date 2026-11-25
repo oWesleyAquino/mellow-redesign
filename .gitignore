@@ -6,3 +6,6 @@ out/
 .DS_Store
 playwright-report/
 test-results/
+
+__pycache__/
+*.pyc

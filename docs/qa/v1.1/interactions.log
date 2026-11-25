@@ -1,0 +1,5 @@
+PASS: card icon/text separation and unique IDs at 10 widths
+PASS: FAQ desktop hover, answer hover, exclusive switching, mouse exit, keyboard Enter/Escape
+PASS: Experience Lab rapid switching, fixed handset size, selection and result
+PASS: mobile touch FAQ exclusive switching and closing
+PASS: reduced motion

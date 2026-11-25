@@ -3,3 +3,40 @@
 .hero-copy h1>span:not(.punct){color:#b6460f}.punct{color:#b6460f}.city-story em{color:#b6460f}.brand-dot{color:var(--orange)}.btn:disabled{opacity:.55;cursor:not-allowed}.demo-tabs button:focus-visible{outline-color:var(--lime)}
 
 .highlight-carousel{margin-top:30px;border:1px solid #171b1b40;border-radius:20px;padding:18px 20px;max-width:440px}.carousel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.carousel-head .eyebrow{margin:0}.carousel-controls{display:flex;gap:6px}.carousel-controls button{border:1px solid #171b1b70;background:transparent;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}.carousel-controls button:hover{background:var(--ink);color:white}.carousel-controls .icon{width:18px;height:18px}.back-arrow{transform:rotate(180deg)}.carousel-index{font-size:11px;font-weight:600;letter-spacing:.08em}.highlight-carousel h3{margin:9px 0}.highlight-carousel p{margin:0;font-size:14px;min-height:43px}.carousel-dots{display:flex;gap:3px;margin-top:10px}.carousel-dots button{width:34px;height:24px;border:0;background:transparent;display:grid;place-items:center}.carousel-dots button::after{content:"";width:24px;height:4px;border-radius:4px;background:#171b1b40}.carousel-dots button[aria-pressed=true]::after{background:var(--ink)}
+
+/* V1.1 — keep service artwork and copy in separate layout regions. */
+.service-card{display:grid;grid-template-rows:auto minmax(62px,1fr) auto;gap:5px;align-items:stretch}
+.service-card .service-art{position:relative;inset:auto;justify-self:end;align-self:stretch;width:52%;height:100%;min-height:62px;max-height:138px;pointer-events:none;overflow:hidden;z-index:0}
+.service-card .service-art>.icon{width:70%;height:78%;max-width:105px;max-height:105px}
+.service-card .service-art span,.service-card .service-art i{width:auto;height:100%;aspect-ratio:1}
+.service-card .service-art i{height:75%}
+.service-card .card-bottom{min-width:0;align-self:end}
+.service-card .card-bottom h3{overflow-wrap:anywhere;font-size:clamp(25px,3vw,46px)}
+@media(max-width:850px){.service-card .service-art{max-height:110px}}
+@media(max-width:520px){.service-card .service-art{width:70%;min-height:44px;max-height:74px}.service-card:last-child .service-art{width:40%;max-height:74px}.service-card .card-bottom h3{font-size:clamp(19px,5.2vw,27px)}}
+/* Full-screen transition inside the fixed handset; outgoing layer never takes focus. */
+.experience-stage{--stage-accent:#F26419;background:#252c29}
+.experience-stage::before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 55% 48%,var(--stage-accent),transparent 72%);opacity:.11;pointer-events:none;transition:background .55s var(--ease)}
+.phone-content{position:relative;min-width:0;overflow:hidden}
+[data-phone-content]{position:relative;min-height:405px}
+.phone-outgoing{position:absolute;inset:0;top:41px;pointer-events:none;overflow:hidden}
+.phone [data-phone-content] .map,.phone .phone-outgoing .map{height:145px;width:100%;object-fit:cover}
+.phone-options button,.demo-tabs button{transition:background-color .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+@media(max-width:520px){[data-phone-content]{min-height:390px}}
+/* Accessible single-open accordion, with animated grid height in both input modes. */
+.faq-heading{font:inherit;margin:0;letter-spacing:normal}
+.faq-trigger{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;width:100%;border:0;background:transparent;color:var(--ink);font:inherit;font-weight:650;padding:21px 0;cursor:pointer;min-height:44px}
+.faq-trigger .icon{flex:none;transition:transform .3s var(--ease)}
+.faq-trigger[aria-expanded=true] .icon{transform:rotate(45deg)}
+.faq-answer p{padding:0 32px 20px 0;margin:0;animation:none}
+.faq-enhanced .faq-answer{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s var(--ease),opacity .25s var(--ease)}
+.faq-enhanced .faq-answer-inner{min-height:0;overflow:hidden}
+.faq-enhanced .is-open .faq-answer{grid-template-rows:1fr;opacity:1}
+.faq-trigger:focus-visible{outline:2px solid #B6460F;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.experience-stage::before,.faq-answer,.faq-trigger .icon{transition:none!important}}
+@property --stage-accent{syntax:'<color>';inherits:true;initial-value:#F26419}
+.experience-stage{transition:--stage-accent .55s var(--ease)}
+.js .experience-stage.reveal{transition:opacity .55s var(--ease),transform .55s var(--ease),--stage-accent .55s var(--ease)}
+@media(prefers-reduced-motion:reduce){.js .experience-stage.reveal{transition:none!important}}
+.service-card{grid-template-columns:minmax(0,1fr);justify-content:stretch}
+.service-card .card-top{width:100%}

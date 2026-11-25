@@ -1,0 +1,56 @@
+
+> mellow-redesign@1.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: HTTP preview serves all routes, assets and 404
+ok 1 - HTTP preview serves all routes, assets and 404
+  ---
+  duration_ms: 150.054322
+  type: 'test'
+  ...
+# Subtest: 19 rotas distintas
+ok 2 - 19 rotas distintas
+  ---
+  duration_ms: 0.652178
+  type: 'test'
+  ...
+# Subtest: serviços possuem simuladores e estados de demonstração
+ok 3 - serviços possuem simuladores e estados de demonstração
+  ---
+  duration_ms: 1.988321
+  type: 'test'
+  ...
+# Subtest: nenhuma senha real ou envio de formulário
+ok 4 - nenhuma senha real ou envio de formulário
+  ---
+  duration_ms: 1.970835
+  type: 'test'
+  ...
+# Subtest: Founder sem disponibilidade inventada
+ok 5 - Founder sem disponibilidade inventada
+  ---
+  duration_ms: 0.314181
+  type: 'test'
+  ...
+# Subtest: FAQ uses unique accessible controls and answer IDs
+ok 6 - FAQ uses unique accessible controls and answer IDs
+  ---
+  duration_ms: 1.910774
+  type: 'test'
+  ...
+# Subtest: demonstrative submit buttons fail closed without JS
+ok 7 - demonstrative submit buttons fail closed without JS
+  ---
+  duration_ms: 4.289862
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 209.26066

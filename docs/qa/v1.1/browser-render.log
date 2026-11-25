@@ -1,0 +1,11 @@
+OK 320 px: 19 rotas sem overflow horizontal
+OK 360 px: 19 rotas sem overflow horizontal
+OK 390 px: 19 rotas sem overflow horizontal
+OK 430 px: 19 rotas sem overflow horizontal
+OK 768 px: 19 rotas sem overflow horizontal
+OK 1024 px: 19 rotas sem overflow horizontal
+OK 1280 px: 19 rotas sem overflow horizontal
+OK 1440 px: 19 rotas sem overflow horizontal
+OK 1920 px: 19 rotas sem overflow horizontal
+OK 2560 px: 19 rotas sem overflow horizontal
+Errors: []
