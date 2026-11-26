@@ -9,3 +9,17 @@ test-results/
 
 __pycache__/
 *.pyc
+
+# Higiene de publicação do portfólio
+.vercel/
+.env*
+node_modules/
+.next/
+out/
+dist/
+test-results/
+playwright-report/
+**/perfil-chrome*/
+**/chrome-profile*/
+*.log
+*.tsbuildinfo

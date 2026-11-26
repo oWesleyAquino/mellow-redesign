@@ -62,3 +62,15 @@ O ícone, a imagem urbana e as ilustrações são referenciados pelos endereços
 Veja `docs/qa/v1.1/REPORT.md` para evidências, escopo e bloqueios. `npm run check` e `npm test` passaram. Os testes de Chromium renderizaram o mesmo HTML/CSS/JS em 19 rotas × 10 larguras, com fontes de fallback e imagens locais. O HTTP foi testado separadamente no servidor preview. Não equivale a um E2E do Next publicado. O npm registry não estava acessível neste ambiente; instalação, build Next, auditoria npm e Lighthouse da V1.1 permanecem pendentes. Firefox, WebKit e WCAG integral não foram validados.
 
 Repositório: https://github.com/oWesleyAquino/mellow-redesign
+
+
+## QA final e execução independente · 2026-11-25
+
+[Case, execução e checklist de publicação](docs/2026-11-25%20-%20Case%20e%20aprovacao.md).
+
+Comando após build: `node scripts/aprovar-local.mjs`. URL: http://127.0.0.1:4306/ . Cada aplicação tem aprovação separada; os resultados de Chromium, Firefox e WebKit estão no relatório da Fase 03. WebKit não equivale a Safari real. Publicação permanece pendente.
+
+
+## Versão aprovada para publicação · 2026-11-26
+
+Aprovação visual individual informada pelo usuário na Fase 04. Identidade, funcionalidades e limitações demonstrativas preservadas. [Case e checklist](docs/2026-11-25%20-%20Case%20e%20aprovacao.md). Safari real, dispositivos físicos, leitores de tela, Core Web Vitals de campo e direitos/licenças continuam pendentes de conferência, sem declaração de aprovação automática. Screenshots locais da versão modernizada em `docs/case-fase04/`.
